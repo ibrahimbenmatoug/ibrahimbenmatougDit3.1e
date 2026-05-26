@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribe Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>RetroWear Thrift</h1>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="subscribe.html">Subscribe Vault</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="subscribe-hero">
+            <h2>Subscribe Vault</h2>
+            <p>Unlock exclusive thrift collections and member-only discounts.</p>
+        </section>
+
+        <section class="tiers">
+
+            <article class="tier-card">
+                <h3>Basic Tier</h3>
+                <p>$5/month</p>
+                <ul>
+                    <li>Early product alerts</li>
+                    <li>Monthly recommendations</li>
+                </ul>
+            </article>
+
+            <article class="tier-card premium">
+                <h3>Premium Tier</h3>
+                <p>$15/month</p>
+
+                <!-- HTML5 Details Element -->
+                <details>
+                    <summary>View Premium Benefits</summary>
+                    <p>
+                        Access exclusive drops, priority reservations,
+                        member discounts, and styling guides.
+                    </p>
+                </details>
+
+                <ul>
+                    <li>Exclusive collections</li>
+                    <li>Priority shopping access</li>
+                    <li>Free delivery</li>
+                </ul>
+            </article>
+
+            <article class="tier-card">
+                <h3>Elite Tier</h3>
+                <p>$30/month</p>
+                <ul>
+                    <li>Personal stylist recommendations</li>
+                    <li>VIP event access</li>
+                    <li>Limited edition pieces</li>
+                </ul>
+            </article>
+
+        </section>
+<section class="member-form-section">
+
+    <h2>Become a Member</h2>
+
+    <form action="mailto:join@foundit.com"
+          method="GET"
+          enctype="text/plain"
+          class="member-form">
+
+        <!-- TEXT INPUT -->
+        <label for="memberName">WRITE YOUR SUBSCRIPTION TIER</label>
+
+        <input type="text"
+               id="memberName"
+               name="subject"
+               placeholder="Enter your preferred tier"
+               required>
+
+        <!-- DROPDOWN -->
+        <label for="tier">CHOOSE YOUR SUBSCRIPTION TIER</label>
+
+        <select id="tier" name="tier" required>
+            <option value="">⌄ Select Tier</option>
+            <option value="Subscription - Basic">
+                Subscription - Basic
+            </option>
+            <option value="Subscription - Premium">
+                Subscription - Premium
+            </option>
+            <option value="Subscription - Elite">
+                Subscription - Elite
+            </option>
+        </select>
+
+        <!-- TEXTAREA -->
+        <label for="message">SPEAK YOUR MIND</label>
+
+        <textarea id="message"
+                  name="body"
+                  rows="6"
+                  placeholder="Write your message here..."
+                  required></textarea>
+
+        <!-- SUBMIT BUTTON -->
+        <input type="submit"
+               value="Submit Application"
+               class="submit-btn">
+
+    </form>
+
+</section>
+    </main>
+
+    <footer>
+        <p>© 2026 RetroWear Thrift | Sustainable Fashion</p>
+    </footer>
+
+</body>
+</html>
